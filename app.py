@@ -15,19 +15,31 @@ st.set_page_config(
 )
 
 # ------------------------------------------------------------
-# CSS KUSTOM (TEMA HIJAU TOSKA)
+# CSS KUSTOM (TEMA HIJAU TOSKA - SUDAH DIPERBAIKI KONTRASNYA)
 # ------------------------------------------------------------
 st.markdown("""
 <style>
+/* Background utama */
 .stApp {
     background-color: #f5f7fa;
 }
+
+/* Sidebar: latar kebiruan, teks gelap */
 [data-testid="stSidebar"] {
     background-color: #e8f0fe;
 }
-html, body, [class*="css"] {
-    color: #1f2937;
+[data-testid="stSidebar"] * {
+    color: #1f2937 !important;
 }
+
+/* Judul sidebar */
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #00695c !important;
+}
+
+/* Kartu metric: latar putih, teks gelap */
 [data-testid="stMetric"] {
     background-color: #ffffff;
     padding: 15px;
@@ -35,6 +47,22 @@ html, body, [class*="css"] {
     border-left: 4px solid #26a69a;
     box-shadow: 0 2px 6px rgba(0,0,0,0.05);
 }
+[data-testid="stMetric"] * {
+    color: #1f2937 !important;
+}
+[data-testid="stMetricLabel"] {
+    color: #6b7280 !important;
+    font-size: 0.9rem !important;
+}
+[data-testid="stMetricValue"] {
+    color: #00695c !important;
+    font-size: 2rem !important;
+}
+[data-testid="stMetricDelta"] {
+    color: #10b981 !important;
+}
+
+/* Judul utama */
 h1, h2, h3 {
     color: #00695c;
 }
